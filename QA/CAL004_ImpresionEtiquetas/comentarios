@@ -1,0 +1,2 @@
+//Cod50000.Events
+//Se ha añadido en Cdu22_OnAfterInsertItemLedgEntry de si es tipo de documento "Sales Return Receipt" se solicita la cantidad de etiquetas que se quiera

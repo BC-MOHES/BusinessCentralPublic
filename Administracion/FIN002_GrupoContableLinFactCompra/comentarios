@@ -1,0 +1,10 @@
+//no es necesario, se ha creado page extension para mostrarlo y en la nueva versión ya está incluido.
+//Pag-Ext50012.ExtPurchaseOrderSubform
+//Ya está en la BaseApplication pero solo la ven Basic y Suit:
+//                }
+//                field("Gen. Prod. Posting Group"; "Gen. Prod. Posting Group")
+//                {
+//                    ApplicationArea = Basic, Suite;
+//                    ToolTip = 'Specifies the item''s product type to link transactions made for this item with the appropriate general ledger account according to the general posting setup.';
+//                    Visible = false;
+//                }

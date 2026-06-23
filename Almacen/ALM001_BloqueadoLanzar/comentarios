@@ -1,0 +1,7 @@
+//Evento en cdu50000
+//  [EventSubscriber(ObjectType::Codeunit, Codeunit::"Release Sales Document", 'OnBeforeReleaseSalesDoc', '', false, false)]
+
+//ficha cliente se genera con el campo bloqueado lanzar narcado.
+//se controla que al lanzar docuemnto venta, el campo no esté bloqueado.
+//no veo control para compras
+//ficha producto se crea bloqueada. No permite insertar un producto el lin. compra/venta/diario si está bloqueado.

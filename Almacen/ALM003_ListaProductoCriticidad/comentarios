@@ -1,0 +1,3 @@
+// Se modifican la extensión de la tabla de Producto y la page ficcha producto
+// Campo añadido "Criticidad" con las opciones Crítico,No Crítico, Crítico no evaluable.
+// Creación nuevo List Page.

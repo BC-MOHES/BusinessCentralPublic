@@ -1,0 +1,50 @@
+{
+  "id": "69a83233-1712-44e8-b024-651a7e3d1e76",
+  "name": "MOEHS App",
+  "publisher": "MOEHS",
+  "version": "1.0.0.1",
+  "brief": "Personalizaciones MOEHS - Migración NAV a BC",
+  "description": "Extensión Business Central para MOEHS - Migración desde NAV a BC26",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "63ca2fa4-4f03-4f2b-a480-172fef340d3f",
+      "name": "System Application",
+      "publisher": "Microsoft",
+      "version": "26.0.0.0"
+    },
+    {
+      "id": "437dbf0e-84ff-417a-965d-ed2bb9650972",
+      "name": "Base Application",
+      "publisher": "Microsoft",
+      "version": "26.0.0.0"
+    },
+    {
+      "id": "c1335042-3002-4257-bf8a-75c898ccb1b3",
+      "name": "Application",
+      "publisher": "Microsoft",
+      "version": "26.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "26.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 59999
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "15.0",
+  "target": "OnPrem",
+  "features": []
+}
