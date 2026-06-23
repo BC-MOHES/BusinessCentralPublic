@@ -1,0 +1,5 @@
+Transferencias. Pendiente traspaso campos a Reservatio Entry que se han de renumerar a 50000.
+Funciones en codeunit 50000 Eventos:
+PROCEDURE CopyItemTrackingTABLETS
+PROCEDURE CopyItemTrackingTABLETS2(aquí hay un campos de Reservation Entry pendiente de traspaso)
+local procedure ModifyTempReservEntrySetIfTransfer

@@ -1,0 +1,14 @@
+{
+  "al.enableCodeAnalysis": true,
+  "al.backgroundCodeAnalysis": true,
+  "al.codeAnalyzers": [
+    "${PerTenantExtensionCop}",
+    "${CodeCop}"
+  ],
+  "al.enableCodeActions": true,
+  "al.incrementalBuild": true,
+  "al.packageCachePath": ".alpackages",
+  "[al]": {
+    "editor.wordBasedSuggestions": "off"
+  }
+}

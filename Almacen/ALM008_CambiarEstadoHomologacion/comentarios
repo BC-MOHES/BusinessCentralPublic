@@ -1,0 +1,7 @@
+//Tab-Ext50023-Ext.Lot No. Information
+//Se ha añadido el campo booleano del Estado de Homolgación (False --> No; True --> Si). Se ha creado Editable=false, para que solo se pueda editar a través del botón
+
+//Pag-Ext50018-Ext.Lot No.Information Card
+//Se ha añadido el campo de Homolgación visible en la parte general y se ha creado un botón que permite cambiar de un estado a otro
+
+//Relacionado con el requisito CAL003

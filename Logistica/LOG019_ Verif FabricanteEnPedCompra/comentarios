@@ -1,0 +1,5 @@
+//Evento en cdu50000
+//  [EventSubscriber(ObjectType::Codeunit, Codeunit::"Release Purchase Document", 'OnBeforeManualReleasePurchaseDoc','',false, false)] --> No está hecho
+// [EventSubscriber(ObjectType::Page, 50, 'OnBeforeActionEvent', 'Release', false, false)] --> Desde page pedido de compra se mira que los 
+// productos que tienen en la línea de compra tengan el campo "Use Only Approved Manufact" en false, si no sale error. No se si se tiene que 
+// mirar este campo u otro, o mirar una page distinta o directamente el Codeunit que se especifíca arriba

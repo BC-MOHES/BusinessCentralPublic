@@ -1,0 +1,9 @@
+//Cod50000_Events --> SE HAN INSERTADO LOS SIGUIENTES EVENTOS:
+
+//Cdu22_OnBeforeInsertItemLedgEntry
+//Cdu22_OnAfterInsertItemLedgEntry
+//Pg50_OnAfterRelease
+//Cdu415_OnBeforeReleasePurchaseDoc
+//Cdu90_OnBeforePostPurchaseDoc
+//Cdu22_OnBeforePostItemJnlLine
+//T39_OnValidateManufacturerCode

@@ -1,0 +1,19 @@
+DTM 28-FEb-2022
+
+1.- Se ha creado en la TAB_Ext500028.ExtSalesLine:
+    a.- se ha añadido la table realtion contra la tabla "Tipo Producto" con estas dos claves pq es un campo referenciado y calculado:
+        - por "Numero de Item"
+        - por "Codigo Cliente"
+
+    b.- se ha añadido a la tabla un nuevo campo NO EDITABLE y CALCULADO llamado "Finish Type" : Text[2] que es el que contendra calculado el valor 
+    del tipo de acabado
+
+    c.- se ha añadido un nuevo campo que es el campo 5007 "Calc. Description Item Type" en lugar del campo que ya existia en la tabla "Description Item
+    Type" porque ha de ser un campo calculado y el campo 5006 "Decription Item Type" se deberia de quitar porque es un campo de tipo Texto y no 
+    calculado
+
+    d.- Se ha creado un metodod trigger OnValidate en el campo "Item Type" que calcula y segun el resultado, es donde realiza el calculo y asigna el valor
+    al campo nuevo "Finish Type", cogiendo las 2 siguientes posiciones al caracter "/" del campo comentario de la tabla "Tipo Producto"
+
+    e.- para poder probar el desarrollo, se ha hecho una extension a la pagina Ext50024 ExtPage46SalesOrderSubForm, añadiendo los 3 campos nuevos
+    para poder ver los resultados y el calculo.

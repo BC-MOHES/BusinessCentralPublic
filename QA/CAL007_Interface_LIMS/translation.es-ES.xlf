@@ -1,0 +1,315 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file datatype="xml" source-language="en-US" target-language="es-ES" original="Please update this value">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 2925395759 - Field 3925716097 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Empresa</source>
+          <target state="translated">Empresa</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field PLANT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 3044567100 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Grupo Contable Inventario</source>
+          <target state="translated">Grupo Reg. Inventario</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field TYPE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 622844223 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cód. Producto</source>
+          <target state="translated">Cód. Producto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field MATCODE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 1905863650 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Descripción</source>
+          <target state="translated">Descripción</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field SAMPLEGROUPNAME - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 2635072103 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº Lote</source>
+          <target state="translated">Nº Lote</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field BATCHNO - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 1198260900 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha Registro</source>
+          <target state="translated">Fecha Registro</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field OPENDATE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 920734317 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha de Fabricacion</source>
+          <target state="translated">Fecha de Fabricacion</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field ENDDATE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 2285609316 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cantidad</source>
+          <target state="translated">Cantidad</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field ESTIMATED_VOL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 2349154559 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº Unidades</source>
+          <target state="translated">Nº Unidades</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field ESTIMATEDVOL_UNITS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 1225215481 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Peso Neto</source>
+          <target state="translated">Peso Neto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field X_NET_WEIGHT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 3728325742 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Peso Bruto</source>
+          <target state="translated">Peso Bruto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field X_GROSS_WEIGHT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 2456197326 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Peso Bruto Resto</source>
+          <target state="translated">Peso Bruto Resto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field X_REMAINDER_GROSS_WEIGHT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 2642406745 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cantidad Resto</source>
+          <target state="translated">Cantidad Resto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field X_REMAINDER_NET_WEIGHT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 3014247984 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Etiquetas</source>
+          <target state="translated">Etiquetas</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field NUM_LABELS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 3940300723 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº Control</source>
+          <target state="translated">Nº Control</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field XNUMCONTROL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 1435368158 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tipo Envase</source>
+          <target state="translated">Tipo Envase</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field VESSEL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 2732999872 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº envases almacen</source>
+          <target state="translated">Nº envases almacen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field X_ENVASEALMACEN - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 2347347655 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº envase Muestras</source>
+          <target state="translated">Nº envase Muestras</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field NUM_CONTAINERS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 2055098821 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº Lote Proveedor</source>
+          <target state="translated">Nº Lote Proveedor</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field SUPPBATCHNO - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 1694021162 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº Lote Fabricante</source>
+          <target state="translated">Nº Lote Fabricante</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field XMFBATCHNO - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 3641178933 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Proveedor</source>
+          <target state="translated">Proveedor</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field SUPPCODE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 1914515766 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fabricante</source>
+          <target state="translated">Fabricante</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field XMANUFACTURAR_SUPP - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 3923787012 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fabricante Homologado</source>
+          <target state="translated">Fabricante Aprobado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field X_FAB_HOMO - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 3426762847 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calidad</source>
+          <target state="translated">Calidad</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field SAMPLE_PROGRAMS.PROGNAME - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 1796607614 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Version</source>
+          <target state="translated">Version</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field SAMPLE_PROGRAMS.VERSION - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 2804193964 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Observaciones Internas</source>
+          <target state="translated">Observaciones Internas</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field COMMENTS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 903091030 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha Navision</source>
+          <target state="translated">Fecha Navision</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field NAV_DATE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 3435238968 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha starLims</source>
+          <target state="translated">Fecha starLims</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field STARLIMS_DATE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 3743345835 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>BatchID</source>
+          <target state="translated">BatchID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field BATCHID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 387365429 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source> ,Procesado,Pendiente,Error</source>
+          <target state="translated"> ,Procesado,Pendiente,Error</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field Estado Registro - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 3660765091 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source> ,Recep. Compra,Salida Fabrica</source>
+          <target state="translated"> ,Recep. Compra,Salida Fabrica</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field Tipo registro - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 2925395759 - Field 1217368811 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha de Retest</source>
+          <target state="translated">Fecha de Retest</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Entrada Lote Interface LIMS - Field EXPDATE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 3743345835 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>BatchID</source>
+          <target state="translated">BatchID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field BATCHID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 3925716097 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Empresa</source>
+          <target state="translated">Empresa</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field PLANT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 2635072103 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº Lote</source>
+          <target state="translated">Nº Lote</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field BATCHNO - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 622844223 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cód. Producto</source>
+          <target state="translated">Cód. Producto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field MATCODE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 1038037459 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha liberacion</source>
+          <target state="translated">Fecha liberacion</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field APPRVDATE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 3968505912 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Estado de liberacion</source>
+          <target state="translated">Estado de liberacion</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field STATUS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 2228369051 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Usuario Liberacion</source>
+          <target state="translated">Usuario Liberacion</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field USER - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 1198260900 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha Solicitud</source>
+          <target state="translated">Fecha Solicitud</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field OPENDATE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 1217368811 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha retest</source>
+          <target state="translated">Fecha retest</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field EXPDATE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 3426762847 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calidad</source>
+          <target state="translated">Calidad</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field SAMPLE_PROGRAMS.PROGNAME - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 2285609316 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cantidad</source>
+          <target state="translated">Cantidad</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field ESTIMATED_VOL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 3435238968 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha starLims</source>
+          <target state="translated">Fecha starLims</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field STARLIMS_DATE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 903091030 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha Navision</source>
+          <target state="translated">Fecha Navision</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field NAV_DATE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 387365429 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source> ,Procesado,Pendiente,Error</source>
+          <target state="translated"> ,Procesado,Pendiente,Error</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field Estado Registro - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 2804193964 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Observaciones Internas</source>
+          <target state="translated">Observaciones Internas</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field COMMENTS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3069093487 - Field 3637992519 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Estado Calidad</source>
+          <target state="translated">Estado Calidad</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Cambio Estado Interface LIMS - Field STATUS_CALIDAD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 972484168 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <target state="translated">Nº Producto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calidades por lote LIMS - Field Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 972484168 - Field 3450651614 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Variant Code</source>
+          <target state="translated">Cód. variante</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calidades por lote LIMS - Field Variant Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 972484168 - Field 1482668068 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Lot No.</source>
+          <target state="translated">Nº lote</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calidades por lote LIMS - Field Lot No. - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

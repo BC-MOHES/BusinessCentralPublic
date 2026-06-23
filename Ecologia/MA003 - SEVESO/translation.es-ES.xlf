@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file datatype="xml" source-language="en-US" target-language="es-ES" original="Please update this value">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 1505205971 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Seveso Category</source>
+          <target state="translated">Categoria Seveso</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Seveso Category - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1505205971 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Category Code</source>
+          <target state="translated">Código Categoría</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Seveso Category - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1505205971 - Field 2251334153 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Lower Threshold</source>
+          <target state="translated">Umbral Inferior</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Seveso Category - Field Lower Th - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1505205971 - Field 1495010 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Upper Threshold</source>
+          <target state="translated">Umbral Superior</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Seveso Category - Field Upper Th - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1505205971 - Field 28344312 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Grouping Id.</source>
+          <target state="translated">Id. Agrupación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Seveso Category - Field Groups - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1505205971 - Field 28344312 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>HEALTH,PHYSICAL,ENVIRONMENT,OTHERS,NOMINATED</source>
+          <target state="translated">SALUD,FISICOS,MEDIOAMBIENTE,OTROS,NOMINADAS</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Seveso Category - Field Groups - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 3060470200 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item Seveso</source>
+          <target state="translated">Producto SEVESO</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Item Seveso - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2917311993 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>SEVESO Report</source>
+          <target state="translated">Listado SEVESO</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report SEVESO Report - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2952936519 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item Seveso</source>
+          <target state="translated">Producto Seveso</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Producto Seveso - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3821263822 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>SEVESO setup category</source>
+          <target state="translated">Configuración Cat. SEVESO</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Configuración Cat. SEVESO - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

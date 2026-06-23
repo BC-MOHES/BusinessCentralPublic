@@ -1,0 +1,5 @@
+//Pag-Ext50016.ExtShiptoAddressCard.al
+//Tab-Ext50014ExtShipToAddress.al
+//codeunit 50000 "Events"
+// VC - 12/05/2022 - Se ha añadido tabién NIF. No se puede hacer con VALIDATE porque entonces modifica NIF en ficha cliente (nuevo BC)
+//OJO con esto porque no se ejecutan entonces validaciones del NIF.

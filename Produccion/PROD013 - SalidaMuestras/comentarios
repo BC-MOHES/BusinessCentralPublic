@@ -1,0 +1,5 @@
+//Pag-Ext50005.ReleasedProdOrder
+//Se ha añadido la acción de Registrar Salida muestras
+
+//Cod50001.ProductionStructureMgt
+//Se ha añadido procedimiento de añadir cantida manualmente el cual llama a la página de AñadirCantidadSalida

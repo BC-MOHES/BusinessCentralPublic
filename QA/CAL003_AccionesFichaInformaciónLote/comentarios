@@ -1,0 +1,14 @@
+//Pag-Ext50018.ExtLotNoInformationCard --> CAL001
+//Se ha añadido la acción de cambiar estado del lote donde hay 5 opciones posibles --> Se pide el motivo del cambio para que posteriormente se registre en la tabla Registro Movimientos Calidad
+
+//Pag-Ext50018.ExtLotNoInformationCard --> CAL001
+//Se ha añadido la acción de cambiar fecha Retest del lote donde hay 5 opciones posibles --> Se pide el motivo del cambio para que posteriormente se registre en la tabla Registro Movimientos Calidad
+
+//Tab50024-RegistroMovimientosCalidad y Pag50024-RegistroMovimientosCalidad
+//Tabla de registro de cambios (Tabla de auditoría)
+
+//Pag50025-CambiarRetestDate
+//Standard Dialog que permite cambiar la fecha de retest mediante input
+
+//Pag50026-SolicitaciónMotivoCambio
+//Standard Dialog con el resumen del cambio y un input de Text para poner motivo del cambio

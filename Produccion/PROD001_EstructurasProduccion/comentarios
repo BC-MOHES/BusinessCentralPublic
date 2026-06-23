@@ -1,0 +1,3 @@
+//tableextension 50012 "ExtProdutionOrder" extends "Production Order"
+//campos nuevos:
+field(51000; "Production Structure No."; Code[20])

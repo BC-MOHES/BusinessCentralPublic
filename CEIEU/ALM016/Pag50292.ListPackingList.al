@@ -1,0 +1,129 @@
+page 50292 "List Packing List"
+{
+    PageType = List;
+    ApplicationArea = All;
+    UsageCategory = Lists;
+    SourceTable = "Cab. Packing List";
+    CardPageId = "Cab Packing List";
+    Caption = 'Lista Packing List';
+
+    layout
+    {
+        area(Content)
+        {
+            repeater(General)
+            {
+                field("Tipo Registr"; "Tipo Registro")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Envío"; "Envío")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Documento origen"; "Documento origen")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Nº Pedido"; "Nº Pedido")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field(Producto; Producto)
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Descripción"; "Descripción")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Total Cdad. Pallets"; "Total Cdad. Pallets")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Total Cdad. Packages"; "Total Cdad. Packages")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Total Cdad. Lote"; "Total Cdad. Lote")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Total Peso Neto (Kg)"; "Total Peso Neto (Kg)")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Total Peso Bruto (Kg)"; "Total Peso Bruto (Kg)")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Total Vol. Real (m3)"; "Total Vol. Real (m3)")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Total Vol. Ap. (m3)"; "Total Vol. Ap. (m3)")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Fecha Preparación"; "Fecha Preparación")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Fecha Disponibilidad"; "Fecha Disponibilidad")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Albarán venta"; "Albarán venta")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field(Comment; Comment)
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Comment Posted"; "Comment Posted")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field(Commets; Commets)
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Humidity Factor"; "Humidity Factor")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Total Peso Neto Humedo (Kg)"; "Total Peso Neto Humedo (Kg)")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+                field("Total Peso Bruto Humedo (Kg)"; "Total Peso Bruto Humedo (Kg)")
+                {
+                    ApplicationArea = All;
+                    Editable = true;
+                }
+            }
+        }
+    }
+}

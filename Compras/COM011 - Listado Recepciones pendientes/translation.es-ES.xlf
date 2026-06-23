@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file datatype="xml" source-language="en-US" target-language="es-ES" original="Please update this value">
+    <body>
+      <group id="body">
+        <trans-unit id="Report 4273744142 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Estimated delivery order list</source>
+          <target state="translated">Listado recepciones previstas/pendientes</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4273744142 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Order Line: %1</source>
+          <target state="translated">Línea pedido compra: %1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Report 4273744142 - NamedType 2363620404" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Estimated delivery order list</source>
+          <target state="translated">Listado recepciones previstas/pendientes</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - NamedType InventoryPurchaseOrdersCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4273744142 - NamedType 684809554" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page</source>
+          <target state="translated">Pág.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - NamedType CurrReportPageNoCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4273744142 - NamedType 1840210013" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor</source>
+          <target state="translated">Proveedor</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - NamedType PurchHeaderPaytoNameCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4273744142 - NamedType 3231324929" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Expected Receipt Date</source>
+          <target state="translated">Fecha recepción esperada</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - NamedType PurchaseLineExpectedReceiptDateCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4273744142 - NamedType 335915062" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Expected Receipt Date</source>
+          <target state="translated">Fecha recepción esperada</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - NamedType PurchaseLinePromisedReceiptDateCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4273744142 - NamedType 4081856023" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity on Backorder</source>
+          <target state="translated">Cdad. pedidos pendientes</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - NamedType BackOrderQtyCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4273744142 - NamedType 1580256502" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Disc. %</source>
+          <target state="translated">% descuento línea</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - NamedType PurchaseLineLineDiscountCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4273744142 - NamedType 1715012363" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Inv. Discount Amount</source>
+          <target state="translated">Importe dto. factura</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - NamedType PurchaseLineInvDiscountAmountCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4273744142 - NamedType 1197726057" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount on Order Incl. VAT</source>
+          <target state="translated">Cantidad pedida IVA incl.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - NamedType PurchaseLineOutstandingAmountCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4273744142 - NamedType 1583171122" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total</source>
+          <target state="translated">Total</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Estimated delivery order list - NamedType TotalCaptionLbl</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

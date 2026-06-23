@@ -1,0 +1,425 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="No2_PurchHdr">
+          <DataField>No2_PurchHdr</DataField>
+        </Field>
+        <Field Name="DocumentDateCaption">
+          <DataField>DocumentDateCaption</DataField>
+        </Field>
+        <Field Name="HomePageCaption">
+          <DataField>HomePageCaption</DataField>
+        </Field>
+        <Field Name="EMailCaption">
+          <DataField>EMailCaption</DataField>
+        </Field>
+        <Field Name="PaymentTermsCaption">
+          <DataField>PaymentTermsCaption</DataField>
+        </Field>
+        <Field Name="TotalText">
+          <DataField>TotalText</DataField>
+        </Field>
+        <Field Name="TextoFijo">
+          <DataField>TextoFijo</DataField>
+        </Field>
+        <Field Name="TextFijo2">
+          <DataField>TextFijo2</DataField>
+        </Field>
+        <Field Name="TextFijo3">
+          <DataField>TextFijo3</DataField>
+        </Field>
+        <Field Name="TextFijo4">
+          <DataField>TextFijo4</DataField>
+        </Field>
+        <Field Name="BlankPOCopyText">
+          <DataField>BlankPOCopyText</DataField>
+        </Field>
+        <Field Name="VendAddr1">
+          <DataField>VendAddr1</DataField>
+        </Field>
+        <Field Name="CompanyAddr1">
+          <DataField>CompanyAddr1</DataField>
+        </Field>
+        <Field Name="VendAddr2">
+          <DataField>VendAddr2</DataField>
+        </Field>
+        <Field Name="CompanyAddr2">
+          <DataField>CompanyAddr2</DataField>
+        </Field>
+        <Field Name="VendAddr3">
+          <DataField>VendAddr3</DataField>
+        </Field>
+        <Field Name="CompanyAddr3">
+          <DataField>CompanyAddr3</DataField>
+        </Field>
+        <Field Name="VendAddr4">
+          <DataField>VendAddr4</DataField>
+        </Field>
+        <Field Name="CompanyAddr4">
+          <DataField>CompanyAddr4</DataField>
+        </Field>
+        <Field Name="VendAddr5">
+          <DataField>VendAddr5</DataField>
+        </Field>
+        <Field Name="CompanyInfoPhNo">
+          <DataField>CompanyInfoPhNo</DataField>
+        </Field>
+        <Field Name="VendAddr6">
+          <DataField>VendAddr6</DataField>
+        </Field>
+        <Field Name="CompanyInfoVatRegNo">
+          <DataField>CompanyInfoVatRegNo</DataField>
+        </Field>
+        <Field Name="CompanyInfoGiroNo">
+          <DataField>CompanyInfoGiroNo</DataField>
+        </Field>
+        <Field Name="CompanyInfoBankName">
+          <DataField>CompanyInfoBankName</DataField>
+        </Field>
+        <Field Name="CompanyInfoBankAccNo">
+          <DataField>CompanyInfoBankAccNo</DataField>
+        </Field>
+        <Field Name="CompanyInfoHomePage">
+          <DataField>CompanyInfoHomePage</DataField>
+        </Field>
+        <Field Name="CompanyInfoEMail">
+          <DataField>CompanyInfoEMail</DataField>
+        </Field>
+        <Field Name="CompanyInfoRegMerc">
+          <DataField>CompanyInfoRegMerc</DataField>
+        </Field>
+        <Field Name="PayToVendNo_PurchHdr">
+          <DataField>PayToVendNo_PurchHdr</DataField>
+        </Field>
+        <Field Name="DocumentDate_PurchHdr">
+          <DataField>DocumentDate_PurchHdr</DataField>
+        </Field>
+        <Field Name="VATNoText">
+          <DataField>VATNoText</DataField>
+        </Field>
+        <Field Name="VATRegNo_PurchHdr">
+          <DataField>VATRegNo_PurchHdr</DataField>
+        </Field>
+        <Field Name="ExpRcptDate_PurchHdr">
+          <DataField>ExpRcptDate_PurchHdr</DataField>
+        </Field>
+        <Field Name="PurchaserText">
+          <DataField>PurchaserText</DataField>
+        </Field>
+        <Field Name="SalesPurchPersonName">
+          <DataField>SalesPurchPersonName</DataField>
+        </Field>
+        <Field Name="No1_PurchHdr">
+          <DataField>No1_PurchHdr</DataField>
+        </Field>
+        <Field Name="ReferenceText">
+          <DataField>ReferenceText</DataField>
+        </Field>
+        <Field Name="YourRef_PurchHdr">
+          <DataField>YourRef_PurchHdr</DataField>
+        </Field>
+        <Field Name="VendAddr7">
+          <DataField>VendAddr7</DataField>
+        </Field>
+        <Field Name="VendAddr8">
+          <DataField>VendAddr8</DataField>
+        </Field>
+        <Field Name="CompanyAddr5">
+          <DataField>CompanyAddr5</DataField>
+        </Field>
+        <Field Name="CompanyAddr6">
+          <DataField>CompanyAddr6</DataField>
+        </Field>
+        <Field Name="OutputNo">
+          <DataField>OutputNo</DataField>
+        </Field>
+        <Field Name="PayTermsDesc">
+          <DataField>PayTermsDesc</DataField>
+        </Field>
+        <Field Name="ShptMethodDesc">
+          <DataField>ShptMethodDesc</DataField>
+        </Field>
+        <Field Name="ShipMetCodeDesc">
+          <DataField>ShipMetCodeDesc</DataField>
+        </Field>
+        <Field Name="ShipTransExp">
+          <DataField>ShipTransExp</DataField>
+        </Field>
+        <Field Name="EntryPointDesc">
+          <DataField>EntryPointDesc</DataField>
+        </Field>
+        <Field Name="CompanyInfoPhNoCaption">
+          <DataField>CompanyInfoPhNoCaption</DataField>
+        </Field>
+        <Field Name="CompanyInfoVatRegNoCaption">
+          <DataField>CompanyInfoVatRegNoCaption</DataField>
+        </Field>
+        <Field Name="CompanyInfoGiroNoCaption">
+          <DataField>CompanyInfoGiroNoCaption</DataField>
+        </Field>
+        <Field Name="CompanyInfoBankNameCaption">
+          <DataField>CompanyInfoBankNameCaption</DataField>
+        </Field>
+        <Field Name="CompanyInfoBankAccNoCaption">
+          <DataField>CompanyInfoBankAccNoCaption</DataField>
+        </Field>
+        <Field Name="ExpectedDateCaption">
+          <DataField>ExpectedDateCaption</DataField>
+        </Field>
+        <Field Name="BlanketPurchOrderNoCaption">
+          <DataField>BlanketPurchOrderNoCaption</DataField>
+        </Field>
+        <Field Name="PageCaption">
+          <DataField>PageCaption</DataField>
+        </Field>
+        <Field Name="UOM_PurchLineCaption">
+          <DataField>UOM_PurchLineCaption</DataField>
+        </Field>
+        <Field Name="Quantity_PurchLineCaption">
+          <DataField>Quantity_PurchLineCaption</DataField>
+        </Field>
+        <Field Name="Description_PurchLineCaption">
+          <DataField>Description_PurchLineCaption</DataField>
+        </Field>
+        <Field Name="ShipmentMethodDescCaption">
+          <DataField>ShipmentMethodDescCaption</DataField>
+        </Field>
+        <Field Name="PurchLineExpectedReceiptDateCaption">
+          <DataField>PurchLineExpectedReceiptDateCaption</DataField>
+        </Field>
+        <Field Name="PurchLineNoCaption">
+          <DataField>PurchLineNoCaption</DataField>
+        </Field>
+        <Field Name="PurchLineVendItemNoCaption">
+          <DataField>PurchLineVendItemNoCaption</DataField>
+        </Field>
+        <Field Name="PayToVendNo_PurchHdrCaption">
+          <DataField>PayToVendNo_PurchHdrCaption</DataField>
+        </Field>
+        <Field Name="UCCaption">
+          <DataField>UCCaption</DataField>
+        </Field>
+        <Field Name="DimText">
+          <DataField>DimText</DataField>
+        </Field>
+        <Field Name="Number1_IntegerLine">
+          <DataField>Number1_IntegerLine</DataField>
+        </Field>
+        <Field Name="HeaderDimensionsCaption">
+          <DataField>HeaderDimensionsCaption</DataField>
+        </Field>
+        <Field Name="ShowInternalInfo">
+          <DataField>ShowInternalInfo</DataField>
+        </Field>
+        <Field Name="Type_PurchLine">
+          <DataField>Type_PurchLine</DataField>
+        </Field>
+        <Field Name="Description_PurchLine">
+          <DataField>Description_PurchLine</DataField>
+        </Field>
+        <Field Name="Quantity_PurchLine">
+          <DataField>Quantity_PurchLine</DataField>
+        </Field>
+        <Field Name="Quantity_PurchLineFormat">
+          <DataField>Quantity_PurchLineFormat</DataField>
+        </Field>
+        <Field Name="UOM_PurchLine">
+          <DataField>UOM_PurchLine</DataField>
+        </Field>
+        <Field Name="UP_PurchLine">
+          <DataField>UP_PurchLine</DataField>
+        </Field>
+        <Field Name="UP_PurchLineFormat">
+          <DataField>UP_PurchLineFormat</DataField>
+        </Field>
+        <Field Name="CUrr_PurchLine">
+          <DataField>CUrr_PurchLine</DataField>
+        </Field>
+        <Field Name="ExpRcptDate_PurchLine">
+          <DataField>ExpRcptDate_PurchLine</DataField>
+        </Field>
+        <Field Name="No_PurchLine">
+          <DataField>No_PurchLine</DataField>
+        </Field>
+        <Field Name="VendItemNo_PurchLine">
+          <DataField>VendItemNo_PurchLine</DataField>
+        </Field>
+        <Field Name="NCas_PurchLine">
+          <DataField>NCas_PurchLine</DataField>
+        </Field>
+        <Field Name="DirectUnitCost_PurchLine">
+          <DataField>DirectUnitCost_PurchLine</DataField>
+        </Field>
+        <Field Name="DirectUnitCost_PurchLineFormat">
+          <DataField>DirectUnitCost_PurchLineFormat</DataField>
+        </Field>
+        <Field Name="LineAmt_PurchLine">
+          <DataField>LineAmt_PurchLine</DataField>
+        </Field>
+        <Field Name="LineAmt_PurchLineFormat">
+          <DataField>LineAmt_PurchLineFormat</DataField>
+        </Field>
+        <Field Name="CurrencyCode_PurchHeader">
+          <DataField>CurrencyCode_PurchHeader</DataField>
+        </Field>
+        <Field Name="LineAmtIclVAT_PurchLine">
+          <DataField>LineAmtIclVAT_PurchLine</DataField>
+        </Field>
+        <Field Name="LineAmtIclVAT_PurchLineFormat">
+          <DataField>LineAmtIclVAT_PurchLineFormat</DataField>
+        </Field>
+        <Field Name="FabName_PurchLine">
+          <DataField>FabName_PurchLine</DataField>
+        </Field>
+        <Field Name="FabAddr1">
+          <DataField>FabAddr1</DataField>
+        </Field>
+        <Field Name="FabCity">
+          <DataField>FabCity</DataField>
+        </Field>
+        <Field Name="FabCP">
+          <DataField>FabCP</DataField>
+        </Field>
+        <Field Name="FabCounty">
+          <DataField>FabCounty</DataField>
+        </Field>
+        <Field Name="FabCountry">
+          <DataField>FabCountry</DataField>
+        </Field>
+        <Field Name="FabName_PurchLineCaption">
+          <DataField>FabName_PurchLineCaption</DataField>
+        </Field>
+        <Field Name="TMLine_Number">
+          <DataField>TMLine_Number</DataField>
+        </Field>
+        <Field Name="TMLine_Italic">
+          <DataField>TMLine_Italic</DataField>
+        </Field>
+        <Field Name="TMLine_Text">
+          <DataField>TMLine_Text</DataField>
+        </Field>
+        <Field Name="TMLine_Bold">
+          <DataField>TMLine_Bold</DataField>
+        </Field>
+        <Field Name="TMLine_Underline">
+          <DataField>TMLine_Underline</DataField>
+        </Field>
+        <Field Name="TMLine_Color">
+          <DataField>TMLine_Color</DataField>
+        </Field>
+        <Field Name="DimText1">
+          <DataField>DimText1</DataField>
+        </Field>
+        <Field Name="Number2_IntegerLine">
+          <DataField>Number2_IntegerLine</DataField>
+        </Field>
+        <Field Name="LineDimensionsCaption">
+          <DataField>LineDimensionsCaption</DataField>
+        </Field>
+        <Field Name="BuyFrmVendNo_PurchHdr">
+          <DataField>BuyFrmVendNo_PurchHdr</DataField>
+        </Field>
+        <Field Name="BuyFrmVendNo_PurchHdrCaption">
+          <DataField>BuyFrmVendNo_PurchHdrCaption</DataField>
+        </Field>
+        <Field Name="SelltoCustNo_PurchHdr">
+          <DataField>SelltoCustNo_PurchHdr</DataField>
+        </Field>
+        <Field Name="ShipToAddr1">
+          <DataField>ShipToAddr1</DataField>
+        </Field>
+        <Field Name="ShipToAddr2">
+          <DataField>ShipToAddr2</DataField>
+        </Field>
+        <Field Name="ShipToAddr3">
+          <DataField>ShipToAddr3</DataField>
+        </Field>
+        <Field Name="ShipToAddr4">
+          <DataField>ShipToAddr4</DataField>
+        </Field>
+        <Field Name="ShipToAddr5">
+          <DataField>ShipToAddr5</DataField>
+        </Field>
+        <Field Name="ShipToAddr6">
+          <DataField>ShipToAddr6</DataField>
+        </Field>
+        <Field Name="ShipToAddr7">
+          <DataField>ShipToAddr7</DataField>
+        </Field>
+        <Field Name="ShipToAddr8">
+          <DataField>ShipToAddr8</DataField>
+        </Field>
+        <Field Name="ShiptoAddressCaption">
+          <DataField>ShiptoAddressCaption</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>
